@@ -19,7 +19,7 @@ abstract class CuentaBancaria implements OperacionBancaria {
     private final String titular;
     private BigDecimal saldo;
 
-    public CuentaBancaria(String numeroCuenta, String titular, BigDecimal saldoInicial) {
+    protected CuentaBancaria(String numeroCuenta, String titular, BigDecimal saldoInicial) {
         if (numeroCuenta == null || numeroCuenta.isBlank()) {
             throw new IllegalArgumentException("El número de cuenta es obligatorio.");
         }
